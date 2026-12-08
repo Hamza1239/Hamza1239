@@ -11,6 +11,6 @@ Senior full-stack engineer in Berlin with 8 years of production experience. I bu
 | [ooxml-text-editor](https://github.com/Hamza1239/ooxml-text-editor) | Edits the text of .docx and .pptx files in the browser without losing formatting: find and replace across formatted runs, byte-identical round trips. |
 | [doc-pipeline](https://github.com/Hamza1239/doc-pipeline) | Asynchronous document processing on a Postgres job queue: SKIP LOCKED workers, retries with backoff, leases, dead-lettering, live React dashboard. |
 
-**Stack:** TypeScript · React · Next.js · Vue 3 · Tailwind CSS · Node.js · Python (Flask, Django) · PostgreSQL · Redis · Docker · AWS · Google Cloud
+**Stack:** TypeScript · React · Next.js · Vue 3 · Tailwind CSS · Node.js · Python (Flask, Django) · PostgreSQL · pgvector · Redis · Docker · AWS · Google Cloud
 
 [hamzaaleem.de](https://hamzaaleem.de) · [LinkedIn](https://www.linkedin.com/in/hamza-aleem-6b0730b6)
